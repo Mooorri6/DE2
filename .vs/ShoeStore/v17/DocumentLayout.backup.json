@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Not Install\\ShoeStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|c:\\not install\\shoestore\\shoestore\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{7BF22541-037D-4DF6-A20D-56E498F84ABD}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductCard.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\ProductCard.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "ShoeStore\\ProductCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T09:18:03.888Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductEditForm.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\ProductEditForm.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "ShoeStore\\ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T14:10:39.353Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductEditForm.cs",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductEditForm.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\ProductEditForm.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductEditForm.cs*",
+              "RelativeToolTip": "ShoeStore\\ProductEditForm.cs*",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAABkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T14:11:38.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductCard.cs",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductCard.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\ProductCard.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\ProductCard.cs*",
+              "RelativeToolTip": "ShoeStore\\ProductCard.cs*",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T09:23:43.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\LoginForm.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ShoeStore\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T09:25:11.145Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\Form1.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Form1.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\Form1.cs",
+              "RelativeToolTip": "ShoeStore\\Form1.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T09:28:42.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Form1.Designer.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\Form1.Designer.cs",
+              "RelativeToolTip": "ShoeStore\\Form1.Designer.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T16:45:45.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\Form1.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Form1.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ShoeStore\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T09:06:04.956Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\OrdersForm.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ShoeStore\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T14:11:07.062Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\LoginForm.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\LoginForm.cs",
+              "RelativeToolTip": "ShoeStore\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T09:26:22.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\Program.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Program.cs",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\Program.cs",
+              "RelativeToolTip": "ShoeStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T09:27:54.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Not Install\\ShoeStore\\ShoeStore\\Model1.edmx",
+              "RelativeDocumentMoniker": "ShoeStore\\Model1.edmx",
+              "ToolTip": "C:\\Not Install\\ShoeStore\\ShoeStore\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "ShoeStore\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-01T09:08:43.523Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

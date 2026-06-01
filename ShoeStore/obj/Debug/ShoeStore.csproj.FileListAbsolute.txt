@@ -1,0 +1,17 @@
+C:\Not Install\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe.config
+C:\Not Install\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe
+C:\Not Install\ShoeStore\ShoeStore\bin\Debug\ShoeStore.pdb
+C:\Not Install\ShoeStore\ShoeStore\bin\Debug\EntityFramework.dll
+C:\Not Install\ShoeStore\ShoeStore\bin\Debug\EntityFramework.xml
+C:\Not Install\ShoeStore\ShoeStore\bin\Debug\ru\EntityFramework.resources.dll
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.AssemblyReference.cache
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.Form1.resources
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.LoginForm.resources
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.ProductCard.resources
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.Properties.Resources.resources
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.GenerateResource.cache
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.CoreCompileInputs.cache
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.Up2Date
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.pdb
+C:\Not Install\ShoeStore\ShoeStore\obj\Debug\ShoeStore.ProductEditForm.resources

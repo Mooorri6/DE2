@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1867cf96bb784b22918b9f326841f1fd" Name="Diagram1">
+        <EntityTypeShape EntityType="ShoeStoreModel.Categories" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Manufacturers" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Orders" Width="1.5" PointX="5.25" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.OrderStatuses" Width="1.5" PointX="3" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Products" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Roles" Width="1.5" PointX="0.75" PointY="10.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Suppliers" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Users" Width="1.5" PointX="3" PointY="10.125" IsExpanded="true" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Products__Catego__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Products__Manufa__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Orders__ProductI__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Orders__StatusId__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Orders__UserId__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Products__Suppli__45F365D3" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Users__RoleId__3B75D760" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
